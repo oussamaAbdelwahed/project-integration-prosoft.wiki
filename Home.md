@@ -1,0 +1,2 @@
+Welcome to the project-integration-prosoft wiki!
+ce projet est un project d'integration qui a pour but d'implementer une application android pour gerer les projets dans un module de gestion de projets Odoo, elle s'interface avec l ERP Odoo avec la technologie JSON-RPC pour permettre une gestion des projets flexible,accessible et distante.
